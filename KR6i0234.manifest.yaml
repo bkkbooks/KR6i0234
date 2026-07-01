@@ -1,0 +1,54 @@
+canonical_identifier: bkk:krp/KR6i0234/v1
+canonical_location: https://kanripo.org/bkk/KR6i0234/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 十善業道經
+  identifiers:
+    alt_id:
+    - T15n0600
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T15/T15n0600.xml
+    old_id: T15n0600
+  edition:
+    short: bkk
+editions:
+- short: 宋
+  label: 宋
+  source_xml_id: wit2
+- short: 元
+  label: 元
+  source_xml_id: wit3
+- short: 明
+  label: 明
+  source_xml_id: wit1
+- short: 宮
+  label: 宮
+  source_xml_id: wit4
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0234_000.yaml, hash: 'sha256:3d6f8931ee2425dd40cd7148e8b87b8cc95920467f8859c1b5d8ecf7d093f21e'}
+  - {seq: 1, filename: KR6i0234_001.yaml, hash: 'sha256:a76f07ae33e1422cd61173e4a5dd6c9a69d9cec392a08faa5b4f06eae704c637'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6i0234_001.markers.yaml, hash: 'sha256:fb4f82a727918d6f16610968c84b2d918fe3da5a9866289383ee3d8e9c7e0414'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6i0234_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 2379
+  label: 十善業道經
+  type: juan
+  level: 1
+hash: sha256:fe74722c2078415ad62b5519bfbbee865e4900da8810d22c939417e5be053703
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
