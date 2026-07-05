@@ -34,9 +34,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0234_000.yaml, hash: 'sha256:3d6f8931ee2425dd40cd7148e8b87b8cc95920467f8859c1b5d8ecf7d093f21e'}
-  - {seq: 1, filename: KR6i0234_001.yaml, hash: 'sha256:a76f07ae33e1422cd61173e4a5dd6c9a69d9cec392a08faa5b4f06eae704c637'}
+  - {seq: 1, filename: KR6i0234_001.yaml, hash: 'sha256:32ea292991f5a1ffdaba818b1fd6087be4dd73a33a9cb91ceacf2f59047af1bf'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6i0234_001.markers.yaml, hash: 'sha256:fb4f82a727918d6f16610968c84b2d918fe3da5a9866289383ee3d8e9c7e0414'}
+  - {seq: 0, role: markers, filename: assets/KR6i0234_000.markers.yaml, hash: 'sha256:58b30329b770fb69d8e0a3b0e5f33b7c60b5e94b01b9de41d4a822c45addc027'}
+  - {seq: 1, role: markers, filename: assets/KR6i0234_001.markers.yaml, hash: 'sha256:00e2ad1bcd1565a3c14df2b6717d222559e07df7c08201765a4258117d054c98'}
 table_of_contents:
 - ref:
     seq: 1
@@ -48,7 +49,4 @@ table_of_contents:
   label: 十善業道經
   type: juan
   level: 1
-hash: sha256:fe74722c2078415ad62b5519bfbbee865e4900da8810d22c939417e5be053703
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:37d70bbcd4a7c74800ff9b32855957ad026de93266f493e69932402d48c8847c
