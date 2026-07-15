@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6i0234/v1
 canonical_location: https://kanripo.org/bkk/KR6i0234/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 十善業道經
   identifiers:
@@ -34,10 +34,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0234_000.yaml, hash: 'sha256:3d6f8931ee2425dd40cd7148e8b87b8cc95920467f8859c1b5d8ecf7d093f21e'}
-  - {seq: 1, filename: KR6i0234_001.yaml, hash: 'sha256:32ea292991f5a1ffdaba818b1fd6087be4dd73a33a9cb91ceacf2f59047af1bf'}
+  - {seq: 1, filename: KR6i0234_001.yaml, hash: 'sha256:2a7e75cb73fd794c7f0a53f6f628c4165f0e48cc42ed3c4f8c0a1dc7d6143b37'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6i0234_000.markers.yaml, hash: 'sha256:58b30329b770fb69d8e0a3b0e5f33b7c60b5e94b01b9de41d4a822c45addc027'}
-  - {seq: 1, role: markers, filename: assets/KR6i0234_001.markers.yaml, hash: 'sha256:00e2ad1bcd1565a3c14df2b6717d222559e07df7c08201765a4258117d054c98'}
+  - {seq: 1, role: markers, filename: assets/KR6i0234_001.markers.yaml, hash: 'sha256:9fd850bb956d95c42aab5568575292eb9880363479282299abc5d4b8ea41e1dc'}
 table_of_contents:
 - ref:
     seq: 1
@@ -49,4 +49,7 @@ table_of_contents:
   label: 十善業道經
   type: juan
   level: 1
-hash: sha256:37d70bbcd4a7c74800ff9b32855957ad026de93266f493e69932402d48c8847c
+hash: sha256:57d5586845f15911be93277bf658c802cdbf1da1e4657be31411751a19f9746a
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
